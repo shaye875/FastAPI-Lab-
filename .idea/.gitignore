@@ -1,0 +1,8 @@
+# Default ignored files
+/../../FastAPI-Lab /.idea/shelf/
+/../../FastAPI-Lab /.idea/workspace.xml
+# Editor-based HTTP Client requests
+/../../FastAPI-Lab /.idea/httpRequests/
+# Datasource local storage ignored files
+/../../FastAPI-Lab /.idea/dataSources/
+/../../FastAPI-Lab /.idea/dataSources.local.xml
